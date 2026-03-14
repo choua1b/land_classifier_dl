@@ -175,6 +175,12 @@ After training, the following files are saved to `/kaggle/working/`:
 
 ---
 
+## 📧 Contact
+
+For questions or feedback, please open an issue on GitHub or contact "chouaibjbel6@gmail.com"
+
+---
+
 ## 🔗 Related
 
 - 📦 **v1 — ML Version:** [land-cover-classification-ml](https://github.com/choua1b/land_classifier_ml)
