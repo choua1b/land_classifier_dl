@@ -1,0 +1,105 @@
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.manifest
+*.spec
+
+# ── Virtual Environments ─────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebooks ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+# Uncomment if you want to ignore all outputs in notebooks:
+# *.ipynb
+
+# ── Model Weights & Checkpoints ──────────────────────────────────────────
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+*.hdf5
+checkpoints/
+outputs/
+runs/
+
+# ── Dataset & Large Files ────────────────────────────────────────────────
+data/
+datasets/
+*.csv
+!class_dict.csv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+
+# ── Training Outputs / Plots ─────────────────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+results/
+logs/
+wandb/
+mlruns/
+tensorboard/
+
+# ── OS & Editor ──────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Secrets & Credentials ────────────────────────────────────────────────
+.env
+.env.*
+*.key
+*.pem
+kaggle.json
+secrets.json
+
+# ── Misc ─────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig
+.cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
