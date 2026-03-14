@@ -143,8 +143,6 @@ class Config:
 | **Mean F1** | 89.64 |
 | **Pixel Accuracy** | 94.56|
 
-*Fill in your results after training.*
-
 ### Per-Class IoU
 
 | Class | IoU | F1 |
